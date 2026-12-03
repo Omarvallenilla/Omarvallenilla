@@ -1,27 +1,29 @@
 # 🖥️ Omar Vallenilla 🌐
 
-I am a **Senior Reliability Engineer** at **Nutanix**, specialized in **virtualization**, **storage**, and **cloud infrastructure**. I studied in **London**, I'm happily married, and outside of work I'm a passionate about **homelabbing** who loves designing resilient, self-hosted systems.
+Hi! I'm a Senior Reliability Engineer at Nutanix, focused on virtualization, storage, and cloud infrastructure.
+
+I studied in London and have lived in 4 different countries so far. Outside of work, I'm happily married to the love of my life, and you'll usually find me playing baseball, tennis, or padel, tinkering with my homelab, or building out Home Assistant automations over Zigbee for the house. I try to be a people person, so feel free to reach out if you ever want to chat about tech, homelabs, or anything else.
 
 ---
 
-## Homelab Architecture & Hardware ⚡
+## Homelab Setup ⚡
 
-### 🗄️ Storage & Backup Node — Custom Built (`TrueNAS`)
+### 🗄️ Storage & Backup Node — Custom Built (TrueNAS)
 
 | Component | Specification |
 | :--- | :--- |
-| **Platform** | Custom Built — W480M · Intel Core i3-10100E |
-| **Memory** | 128 GB ECC RAM |
-| **Data Pool** | 6 × 18 TB HDD |
-| **Apps Pool** | 2 × 2 TB NVMe |
-| **Backup Pool** | 3 × 1 TB NVMe |
-| **Temp Pool** | 1 × 2 TB SSD |
+| Platform | Custom Built — W480M · Intel Core i3-10100E |
+| Memory | 128 GB ECC RAM |
+| Data Pool | 6 × 18 TB HDD |
+| Apps Pool | 2 × 2 TB NVMe |
+| Backup Pool | 3 × 1 TB NVMe |
+| Temp Pool | 1 × 2 TB SSD |
 
-### 🧩 Compute Cluster — 3-Node `Proxmox VE` + `Ceph`
+### 🧩 Compute Cluster — 3-Node Proxmox VE + Ceph
 
-- **Node 1**: 1 × ASUS NUC 14 Pro (Core Ultra 5 · **128 GB RAM** · 4 TB NVMe)
-- **Nodes 2 & 3**: 2 × ASUS NUC 14 Pro (Core Ultra 5 · **64 GB RAM** · 4 TB NVMe)
-- **Storage & Fabric**: Distributed **Ceph** storage interconnected via a **mesh Thunderbolt network**
+- Node 1: 1 × ASUS NUC 14 Pro (Core Ultra 5 · 128 GB RAM · 4 TB NVMe)
+- Nodes 2 & 3: 2 × ASUS NUC 14 Pro (Core Ultra 5 · 64 GB RAM · 4 TB NVMe)
+- Storage & Fabric: Distributed Ceph storage interconnected via a mesh Thunderbolt network
 
 ---
 
@@ -43,12 +45,14 @@ I am a **Senior Reliability Engineer** at **Nutanix**, specialized in **virtuali
         <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
         <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
     </dd>
-    <dt>Automation &amp; Scripting:</dt>
+    <dt>Automation &amp; Smart Home:</dt>
     <dd>
         <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
         <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
         <img alt="Terraform" src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
         <img alt="Ansible" src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
+        <img alt="Home Assistant" src="https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white" />
+        <img alt="Zigbee" src="https://img.shields.io/badge/Zigbee-EB0443?style=for-the-badge&logo=zigbee&logoColor=white" />
     </dd>
 </dl>
 
