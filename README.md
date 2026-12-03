@@ -25,6 +25,15 @@ I studied in London and have lived in 4 different countries so far. Outside of w
 - Nodes 2 & 3: 2 × ASUS NUC 14 Pro (Core Ultra 5 · 64 GB RAM · 4 TB NVMe)
 - Storage & Fabric: Distributed Ceph storage interconnected via a mesh Thunderbolt network
 
+### 🤖 Local AI Node — Framework Desktop
+
+- Framework Desktop · AMD Ryzen AI 395+ · 128 GB DDR5 RAM
+
+### 📡 Rack & Networking
+
+- The Proxmox nodes and Framework Desktop all live inside a DeskPi mini rack, with UniFi handling all the networking.
+- Everything is wall-mounted to prevent any "unintended" power-offs or mysterious cable removals (yes, it has happened before).
+
 ---
 
 ## Tech Stack & Tools 🛠️
