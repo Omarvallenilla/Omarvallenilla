@@ -1,6 +1,6 @@
 # 🖥️ Omar Vallenilla 🌐
 
-I am a **Senior Reliability Engineer** at **Nutanix**, specialized in **virtualization**, **storage**, and **cloud infrastructure**. I studied in **London**, I'm happily married, and outside of work I'm a passionate **homelab aficionado** who loves designing resilient, self-hosted systems.
+I am a **Senior Reliability Engineer** at **Nutanix**, specialized in **virtualization**, **storage**, and **cloud infrastructure**. I studied in **London**, I'm happily married, and outside of work I'm a passionate about **homelabbing** who loves designing resilient, self-hosted systems.
 
 ---
 
