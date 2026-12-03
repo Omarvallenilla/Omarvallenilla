@@ -70,6 +70,7 @@ I studied in London and have lived in 4 different countries so far. Outside of w
 
 - **[trmnl-bro-code](https://github.com/Omarvallenilla/trmnl-bro-code)** — Custom TRMNL Private Plugin displaying Barney Stinson's *The Bro Code* (*How I Met Your Mother*) with an inline vector Suit & Tie emblem across Full, Half, and Quadrant e-ink layouts.
 - **[trmnl-himym-quotes](https://github.com/Omarvallenilla/trmnl-himym-quotes)** — Custom TRMNL Private Plugin inspired by *The Office* plugin, pairing *How I Met Your Mother* quotes with high-contrast character portraits across all 4 e-ink layouts.
+- **[trmnl-friends-quotes](https://github.com/Omarvallenilla/trmnl-friends-quotes)** — Custom TRMNL Private Plugin featuring 102 *Friends* (*Central Perk*) quotes and character portraits optimized for TRMNL OG and TRMNL X e-ink displays.
 
 ---
 
