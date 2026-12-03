@@ -1,16 +1,65 @@
-## Hi there 👋
+# 🖥️ Omar Vallenilla 🌐
 
-<!--
-**Omarvallenilla/Omarvallenilla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Senior Reliability Engineer** at **Nutanix**, specialized in **virtualization**, **storage**, and **cloud infrastructure**. I studied in **London**, I'm happily married, and outside of work I'm a passionate **homelab aficionado** who loves designing resilient, self-hosted systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Homelab Architecture & Hardware ⚡
+
+### 🗄️ Storage & Backup Node — Custom Built (`TrueNAS`)
+
+| Component | Specification |
+| :--- | :--- |
+| **Platform** | Custom Built — W480M · Intel Core i3-10100E |
+| **Memory** | 128 GB ECC RAM |
+| **Data Pool** | 6 × 18 TB HDD |
+| **Apps Pool** | 2 × 2 TB NVMe |
+| **Backup Pool** | 3 × 1 TB NVMe |
+| **Temp Pool** | 1 × 2 TB SSD |
+
+### 🧩 Compute Cluster — 3-Node `Proxmox VE` + `Ceph`
+
+- **Node 1**: 1 × ASUS NUC 14 Pro (Core Ultra 5 · **128 GB RAM** · 4 TB NVMe)
+- **Nodes 2 & 3**: 2 × ASUS NUC 14 Pro (Core Ultra 5 · **64 GB RAM** · 4 TB NVMe)
+- **Storage & Fabric**: Distributed **Ceph** storage interconnected via a **mesh Thunderbolt network**
+
+---
+
+## Tech Stack & Tools 🛠️
+
+<dl>
+    <dt>Virtualization &amp; Storage:</dt>
+    <dd>
+        <img alt="Nutanix" src="https://img.shields.io/badge/Nutanix-024DA1?style=for-the-badge&logo=nutanix&logoColor=white" />
+        <img alt="Proxmox" src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
+        <img alt="Ceph" src="https://img.shields.io/badge/Ceph-EF5C55?style=for-the-badge&logo=ceph&logoColor=white" />
+        <img alt="TrueNAS" src="https://img.shields.io/badge/TrueNAS-0095D5?style=for-the-badge&logo=truenas&logoColor=white" />
+        <img alt="OpenZFS" src="https://img.shields.io/badge/OpenZFS-2B5B84?style=for-the-badge&logo=files&logoColor=white" />
+    </dd>
+    <dt>Cloud, Containers &amp; GitOps:</dt>
+    <dd>
+        <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+        <img alt="ArgoCD" src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" />
+        <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+        <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+    </dd>
+    <dt>Automation &amp; Scripting:</dt>
+    <dd>
+        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+        <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+        <img alt="Terraform" src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
+        <img alt="Ansible" src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
+    </dd>
+</dl>
+
+---
+
+<details open>
+    <summary>⚡ Connect with me</summary>
+
+<br />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omarvallenilla/)
+[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HMHDgUCX)
+
+</details>
