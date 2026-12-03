@@ -72,6 +72,8 @@ I studied in London and have lived in 4 different countries so far. Outside of w
 - **[trmnl-himym-quotes](https://github.com/Omarvallenilla/trmnl-himym-quotes)** — Custom TRMNL Private Plugin inspired by *The Office* plugin, pairing *How I Met Your Mother* quotes with high-contrast character portraits across all 4 e-ink layouts.
 - **[trmnl-friends-quotes](https://github.com/Omarvallenilla/trmnl-friends-quotes)** — Custom TRMNL Private Plugin featuring *Friends* (*Central Perk*) quotes and character portraits optimized for TRMNL OG and TRMNL X e-ink displays.
 
+If you're thinking about getting a TRMNL and want to support or collaborate with me, feel free to use my [TRMNL referral link](https://trmnl.com/?ref=OmarVallenilla) (disclosure: it's a Give \$10, Get \$10 referral—you get \$10 off and I get \$10 too).
+
 ---
 
 <details open>
